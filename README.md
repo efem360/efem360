@@ -20,6 +20,10 @@
 
 <a id="english"></a>
 
+## Latest updates
+
+**30 December 2026 · Greasy Fork launch**: Published the first userscript, [Instagram Bold Text Remover v1.0.1](https://greasyfork.org/tr/scripts/613713), and added six public developer and project links to my [Greasy Fork author profile](https://greasyfork.org/tr/users/929592-efem360). You can now find the source and related work from one place.
+
 ## What I build
 
 I develop browser tools and automation that make everyday digital workflows easier, alongside speech applications. I focus on clear interfaces, dependable behavior and practical solutions, with a particular interest in open-source development.
@@ -67,6 +71,10 @@ I welcome reproducible bug reports, practical suggestions and useful contributio
 ## Türkçe
 
 Merhaba, ben **Kemal Kalender**. Günlük dijital işleri kolaylaştıran tarayıcı araçları, otomasyon ve ses uygulamaları geliştiriyorum. Kullanışlı arayüzlere, çalışan sistemi koruyarak iyileştirmeye ve gerçek sorunlara çözüm üretmeye önem veriyorum.
+
+### Son gelişmeler
+
+**30 Aralık 2026 · Greasy Fork yayını**: İlk kullanıcı betiğimi, [Instagram Kalın Yazı Kaldırma v1.0.1](https://greasyfork.org/tr/scripts/613713), yayımladım ve [Greasy Fork geliştirici profilime](https://greasyfork.org/tr/users/929592-efem360) altı herkese açık geliştirici ve proje bağlantısı ekledim. Kaynak koda ve ilgili çalışmalarıma artık tek noktadan ulaşabilirsiniz.
 
 - **[YouTube Master Hub](https://github.com/efem360/YouTube-Master-Hub):** Firefox ve Chrome için modüler YouTube özelleştirme eklentisi. [Firefox 0.1.2](https://addons.mozilla.org/addon/youtube-master-hub/) · [Chrome Dev.30 ön sürümü](https://github.com/efem360/YouTube-Master-Hub/releases/tag/v0.1.2-dev.30)
 - **[Tampermonkey Scripts](https://github.com/efem360/Tampermonkey-Scripts):** Tarayıcı deneyimini kolaylaştıran bağımsız kullanıcı betikleri. [Greasy Fork geliştirici profilim](https://greasyfork.org/tr/users/929592-efem360) · [Yayımlanan betik: Instagram Kalın Yazı Kaldırma 1.0.1](https://greasyfork.org/tr/scripts/613713)
