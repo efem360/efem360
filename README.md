@@ -40,6 +40,12 @@ A separate collection of independent userscripts for everyday web workflows, int
 
 [Source collection](https://github.com/efem360/Tampermonkey-Scripts) · [Greasy Fork · Userscripts](https://greasyfork.org/tr/users/929592-efem360)
 
+**Published userscript:**
+
+<a href="https://greasyfork.org/tr/scripts/613713"><img src="./assets/button-instagram-bold.svg" width="350" alt="Instagram Bold Text Remover · Greasy Fork version 1.0.1"></a>
+
+Removes bold font weights from Instagram's interface for a lighter reading experience.
+
 ### [Turkish Speech Synthesizer](https://github.com/efem360/Turkish-Speech-Synthesizer)
 
 <a href="https://github.com/efem360/Turkish-Speech-Synthesizer"><img src="./assets/project-speech.svg" width="900" alt="Turkish Speech Synthesizer — Python and Flask multi-engine text-to-speech"></a>
@@ -63,7 +69,7 @@ I welcome reproducible bug reports, practical suggestions and useful contributio
 Merhaba, ben **Kemal Kalender**. Günlük dijital işleri kolaylaştıran tarayıcı araçları, otomasyon ve ses uygulamaları geliştiriyorum. Kullanışlı arayüzlere, çalışan sistemi koruyarak iyileştirmeye ve gerçek sorunlara çözüm üretmeye önem veriyorum.
 
 - **[YouTube Master Hub](https://github.com/efem360/YouTube-Master-Hub):** Firefox ve Chrome için modüler YouTube özelleştirme eklentisi. [Firefox 0.1.2](https://addons.mozilla.org/addon/youtube-master-hub/) · [Chrome Dev.30 ön sürümü](https://github.com/efem360/YouTube-Master-Hub/releases/tag/v0.1.2-dev.30)
-- **[Tampermonkey Scripts](https://github.com/efem360/Tampermonkey-Scripts):** Tarayıcı deneyimini kolaylaştıran bağımsız kullanıcı betikleri. [Greasy Fork geliştirici profilim](https://greasyfork.org/tr/users/929592-efem360)
+- **[Tampermonkey Scripts](https://github.com/efem360/Tampermonkey-Scripts):** Tarayıcı deneyimini kolaylaştıran bağımsız kullanıcı betikleri. [Greasy Fork geliştirici profilim](https://greasyfork.org/tr/users/929592-efem360) · [Yayımlanan betik: Instagram Kalın Yazı Kaldırma 1.0.1](https://greasyfork.org/tr/scripts/613713)
 - **[Turkish Speech Synthesizer](https://github.com/efem360/Turkish-Speech-Synthesizer):** Windows için Python/Flask tabanlı, yerel ve çevrimiçi çok motorlu Türkçe metin seslendirme projesi.
 
 **Çalışma alanlarım:** JavaScript · TypeScript · Python · HTML/CSS · Flask · tarayıcı eklentileri · otomatik ve manuel testler
