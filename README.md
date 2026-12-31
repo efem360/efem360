@@ -19,8 +19,8 @@
 
 <a href="https://greasyfork.org/tr/users/929592-efem360"><img src="./assets/button-greasyfork.svg" width="164" alt="Greasy Fork — published userscripts"></a>
 <a href="https://addons.mozilla.org/addon/youtube-master-hub/"><img src="./assets/button-mozilla.svg" width="164" alt="Mozilla Firefox Add-ons — YouTube Master Hub available"></a>
-<a href="https://github.com/efem360/YouTube-Master-Hub#edge-review"><img src="./assets/button-edge.en.svg" width="164" alt="Microsoft Edge add-on information — project page"></a>
-<a href="https://github.com/efem360/YouTube-Master-Hub#opera-review"><img src="./assets/button-opera.en.svg" width="164" alt="Opera add-on information — project page"></a>
+<a href="https://github.com/efem360/YouTube-Master-Hub#edge-review"><img src="./assets/button-edge-name.en.svg" width="164" alt="Microsoft Edge add-on information — project page"></a>
+<a href="https://github.com/efem360/YouTube-Master-Hub#opera-review"><img src="./assets/button-opera-name.en.svg" width="164" alt="Opera add-on information — project page"></a>
 
 Firefox and Greasy Fork open published listings; Edge and Opera open release information on the project page.
 
