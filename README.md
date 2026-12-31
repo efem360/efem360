@@ -46,6 +46,14 @@ YouTube controls, layout customization and productivity features in one modular 
 
 [Firefox 0.1.2 · Mozilla Add-ons](https://addons.mozilla.org/addon/youtube-master-hub/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hbjpapdoflfmkmicdbgepaijghnkeoap) · [Chrome Dev.30 · GitHub prerelease](https://github.com/efem360/YouTube-Master-Hub/releases/tag/v0.1.2-dev.30)
 
+### [Google Master Hub](https://github.com/efem360/Google-Master-Hub)
+
+<a href="https://github.com/efem360/Google-Master-Hub"><img src="./assets/project-google-master-hub.svg" width="900" alt="Google Master Hub — modular Google search and productivity tools, development preview"></a>
+
+A native browser-extension successor to Google Control Panel, with modular search, research and productivity tools. Originally created by [Gülşen Kalender](https://github.com/gulsenkalender); continued development by Kemal Kalender / efem360. **v0.1.0 Dev.1 development preview** — public source, not a browser-store release.
+
+[Project source](https://github.com/efem360/Google-Master-Hub) · [Contributors and attribution](https://github.com/efem360/Google-Master-Hub/blob/main/AUTHORS.md)
+
 ### [Tampermonkey Scripts](https://github.com/efem360/Tampermonkey-Scripts)
 
 <a href="https://github.com/efem360/Tampermonkey-Scripts"><img src="./assets/project-userscripts.svg" width="900" alt="Tampermonkey Scripts — independent web userscripts"></a>
