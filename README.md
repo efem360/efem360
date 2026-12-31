@@ -28,7 +28,7 @@
 
 Firefox, Microsoft Edge and Greasy Fork open published listings; Opera opens release information on the project page.
 
-**Developer package:** [Chrome Dev.30 · GitHub prerelease](https://github.com/efem360/YouTube-Master-Hub/releases/tag/v0.1.2-dev.30) (not a store release).
+**Developer package:** [Chrome developer packages · GitHub Releases](https://github.com/efem360/YouTube-Master-Hub/releases) (not a Chrome Web Store link).
 
 </div>
 
@@ -44,15 +44,15 @@ I develop browser tools and automation that make everyday digital workflows easi
 
 YouTube controls, layout customization and productivity features in one modular browser extension. I focus on cross-browser reliability, clear settings and regression testing.
 
-[Firefox 0.1.2 · Mozilla Add-ons](https://addons.mozilla.org/addon/youtube-master-hub/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hbjpapdoflfmkmicdbgepaijghnkeoap) · [Chrome Dev.30 · GitHub prerelease](https://github.com/efem360/YouTube-Master-Hub/releases/tag/v0.1.2-dev.30)
+[Firefox · Mozilla Add-ons](https://addons.mozilla.org/addon/youtube-master-hub/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hbjpapdoflfmkmicdbgepaijghnkeoap) · [Chrome developer packages · GitHub Releases](https://github.com/efem360/YouTube-Master-Hub/releases)
 
 ### [Google Master Hub](https://github.com/efem360/Google-Master-Hub)
 
-<a href="https://github.com/efem360/Google-Master-Hub"><img src="./assets/project-google-master-hub.svg" width="900" alt="Google Master Hub — modular Google search and productivity tools, development preview"></a>
+<a href="https://github.com/efem360/Google-Master-Hub"><img src="./assets/project-google-master-hub.svg" width="900" alt="Google Master Hub — modular Google search and productivity tools"></a>
 
-A native browser-extension successor to Google Control Panel, with modular search, research and productivity tools. **Project owner and maintainer:** Kemal Kalender (efem360). **v0.1.0 Dev.1 development preview** — public source, not a browser-store release.
+A native browser-extension successor to Google Control Panel, with modular search, research and productivity tools. **Project owner and maintainer:** Kemal Kalender (efem360). Public source and developer packages are available on GitHub; see the project page for current store availability.
 
-[Project source](https://github.com/efem360/Google-Master-Hub) · [Project ownership and source notices](https://github.com/efem360/Google-Master-Hub/blob/main/AUTHORS.md)
+[Project source](https://github.com/efem360/Google-Master-Hub) · [Developer packages · GitHub Releases](https://github.com/efem360/Google-Master-Hub/releases) · [Project ownership and source notices](https://github.com/efem360/Google-Master-Hub/blob/main/AUTHORS.md)
 
 ### [Tampermonkey Scripts](https://github.com/efem360/Tampermonkey-Scripts)
 

@@ -28,7 +28,7 @@
 
 Firefox, Microsoft Edge ve Greasy Fork yayımlanmış mağaza sayfalarına; Opera ise proje sayfasındaki yayın bilgilerine yönlendirir.
 
-**Geliştirici paketi:** [Chrome Dev.30 · GitHub ön sürümü](https://github.com/efem360/YouTube-Master-Hub/releases/tag/v0.1.2-dev.30) (mağaza sürümü değil).
+**Geliştirici paketi:** [Chrome geliştirici paketleri · GitHub Releases](https://github.com/efem360/YouTube-Master-Hub/releases) (Chrome Web Store bağlantısı değildir).
 
 </div>
 
@@ -44,15 +44,15 @@ Günlük dijital işleri kolaylaştıran tarayıcı araçları, otomasyon ve ses
 
 YouTube oynatma, görünüm ve üretkenlik özelliklerini tek bir modüler eklentide birleştiriyorum. Tarayıcılar arası güvenilirlik, anlaşılır ayarlar ve regresyon testleri önceliklerim.
 
-[Firefox 0.1.2 · Mozilla Add-ons](https://addons.mozilla.org/addon/youtube-master-hub/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hbjpapdoflfmkmicdbgepaijghnkeoap) · [Chrome Dev.30 · GitHub ön sürümü](https://github.com/efem360/YouTube-Master-Hub/releases/tag/v0.1.2-dev.30)
+[Firefox · Mozilla Add-ons](https://addons.mozilla.org/addon/youtube-master-hub/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hbjpapdoflfmkmicdbgepaijghnkeoap) · [Chrome geliştirici paketleri · GitHub Releases](https://github.com/efem360/YouTube-Master-Hub/releases)
 
 ### [Google Master Hub](https://github.com/efem360/Google-Master-Hub)
 
-<a href="https://github.com/efem360/Google-Master-Hub"><img src="./assets/project-google-master-hub.svg" width="900" alt="Google Master Hub — modüler Google arama ve üretkenlik araçları, geliştirme önizlemesi"></a>
+<a href="https://github.com/efem360/Google-Master-Hub"><img src="./assets/project-google-master-hub.svg" width="900" alt="Google Master Hub — modüler Google arama ve üretkenlik araçları"></a>
 
-Google Control Panel'in yerini alması için geliştirilen yerel tarayıcı eklentisi; modüler arama, araştırma ve üretkenlik araçları. **Proje sahibi ve yürütücüsü:** Kemal Kalender (efem360). **v0.1.0 Dev.1 geliştirme önizlemesi** — açık kaynak; henüz tarayıcı mağazası yayını değil.
+Google Control Panel'in yerini alması için geliştirilen yerel tarayıcı eklentisi; modüler arama, araştırma ve üretkenlik araçları. **Proje sahibi ve yürütücüsü:** Kemal Kalender (efem360). Açık kaynak kod ve geliştirici paketleri GitHub'dadır; güncel mağaza durumunu proje sayfasından izleyebilirsiniz.
 
-[Proje kaynak kodu](https://github.com/efem360/Google-Master-Hub) · [Proje sahipliği ve kaynak bildirimleri](https://github.com/efem360/Google-Master-Hub/blob/main/AUTHORS.md)
+[Proje kaynak kodu](https://github.com/efem360/Google-Master-Hub) · [Geliştirici paketleri · GitHub Releases](https://github.com/efem360/Google-Master-Hub/releases) · [Proje sahipliği ve kaynak bildirimleri](https://github.com/efem360/Google-Master-Hub/blob/main/AUTHORS.md)
 
 ### [Tampermonkey Scripts](https://github.com/efem360/Tampermonkey-Scripts)
 
