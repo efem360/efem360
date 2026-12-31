@@ -19,8 +19,8 @@
 
 <a href="https://greasyfork.org/tr/users/929592-efem360"><img src="./assets/button-greasyfork.svg" width="164" alt="Greasy Fork — yayımlanmış kullanıcı betiklerim"></a>
 <a href="https://addons.mozilla.org/addon/youtube-master-hub/"><img src="./assets/button-mozilla.svg" width="164" alt="Mozilla Firefox Add-ons — YouTube Master Hub yayında"></a>
-<a href="https://github.com/efem360/YouTube-Master-Hub/blob/main/README.TR.md#edge-review"><img src="./assets/button-edge.tr.svg" width="164" alt="Microsoft Edge eklenti bilgileri — proje sayfası"></a>
-<a href="https://github.com/efem360/YouTube-Master-Hub/blob/main/README.TR.md#opera-review"><img src="./assets/button-opera.tr.svg" width="164" alt="Opera eklenti bilgileri — proje sayfası"></a>
+<a href="https://github.com/efem360/YouTube-Master-Hub/blob/main/README.TR.md#edge-review"><img src="./assets/button-edge-name.tr.svg" width="164" alt="Microsoft Edge eklenti bilgileri — proje sayfası"></a>
+<a href="https://github.com/efem360/YouTube-Master-Hub/blob/main/README.TR.md#opera-review"><img src="./assets/button-opera-name.tr.svg" width="164" alt="Opera eklenti bilgileri — proje sayfası"></a>
 
 Firefox ve Greasy Fork yayımlanmış mağaza sayfalarına; Edge ve Opera ise proje sayfasındaki yayın bilgilerine yönlendirir.
 
