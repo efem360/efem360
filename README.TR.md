@@ -17,7 +17,7 @@
 <a href="https://g.dev/efem360"><img src="./assets/button-google.svg" width="164" alt="Google Developer profilim"></a>
 <a href="https://tr.linkedin.com/in/kemalkalender"><img src="./assets/button-linkedin.svg" width="164" alt="LinkedIn profilim"></a>
 
-[Bio.link](https://bio.link/kemalkalender)
+[Bio.link](https://bio.link/kemalkalender) · [Wellfound profesyonel profilim](https://wellfound.com/u/kemal-kalender)
 
 ### Mağazalar ve yayın kanalları
 
