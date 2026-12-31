@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="./assets/profile-hero.svg" width="1040" alt="Kemal Kalender (efem360) — yazılım geliştiricisi ve açık kaynak proje geliştiricisi; tarayıcı araçları, otomasyon ve ses uygulamaları">
+<a href="https://efem360.github.io/"><img src="./assets/profile-hero.svg" width="1040" alt="Resmî web sitesini aç — Kemal Kalender (efem360) — yazılım geliştiricisi ve açık kaynak proje geliştiricisi; tarayıcı araçları, otomasyon ve ses uygulamaları"></a>
 
 # Merhaba, ben Kemal Kalender 👋
 
 **Kullanışlı yazılımlar geliştiriyor, ayrıntıları iyileştiriyor ve işe yarayan çözümleri paylaşıyorum.**
+
+**[Resmî web sitemi ziyaret et · efem360.github.io ↗](https://efem360.github.io/)** · [Bio.link](https://bio.link/kemalkalender)
 
 [![English](./assets/lang-en.svg)](./README.md) [![Türkçe](./assets/lang-tr.svg)](./README.TR.md)
 
@@ -14,8 +16,6 @@
 <a href="https://github.com/efem360"><img src="./assets/button-github.svg" width="164" alt="GitHub geliştirici profilim"></a>
 <a href="https://g.dev/efem360"><img src="./assets/button-google.svg" width="164" alt="Google Developer profilim"></a>
 <a href="https://tr.linkedin.com/in/kemalkalender"><img src="./assets/button-linkedin.svg" width="164" alt="LinkedIn profilim"></a>
-
-**Resmî web sitem:** [efem360.github.io](https://efem360.github.io/tr/) · [Bio.link](https://bio.link/kemalkalender)
 
 ### Mağazalar ve yayın kanalları
 
