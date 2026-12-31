@@ -17,7 +17,7 @@
 <a href="https://g.dev/efem360"><img src="./assets/button-google.svg" width="164" alt="Google Developer profile"></a>
 <a href="https://tr.linkedin.com/in/kemalkalender"><img src="./assets/button-linkedin.svg" width="164" alt="LinkedIn profile"></a>
 
-[Bio.link](https://bio.link/kemalkalender)
+[Bio.link](https://bio.link/kemalkalender) · [Wellfound professional profile](https://wellfound.com/u/kemal-kalender)
 
 ### Stores & distribution
 
