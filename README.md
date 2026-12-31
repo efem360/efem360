@@ -19,10 +19,10 @@
 
 <a href="https://greasyfork.org/tr/users/929592-efem360"><img src="./assets/button-greasyfork.svg" width="164" alt="Greasy Fork — published userscripts"></a>
 <a href="https://addons.mozilla.org/addon/youtube-master-hub/"><img src="./assets/button-mozilla.svg" width="164" alt="Mozilla Firefox Add-ons — YouTube Master Hub available"></a>
-<a href="https://github.com/efem360/YouTube-Master-Hub#edge-review"><img src="./assets/button-edge.en.svg" width="164" alt="Microsoft Edge add-on information — project page"></a>
+<a href="https://microsoftedge.microsoft.com/addons/detail/hbjpapdoflfmkmicdbgepaijghnkeoap"><img src="./assets/button-edge.en.svg" width="164" alt="Microsoft Edge Add-ons — YouTube Master Hub"></a>
 <a href="https://github.com/efem360/YouTube-Master-Hub#opera-review"><img src="./assets/button-opera.en.svg" width="164" alt="Opera add-on information — project page"></a>
 
-Firefox and Greasy Fork open published listings; Edge and Opera open release information on the project page.
+Firefox, Microsoft Edge and Greasy Fork open published listings; Opera opens release information on the project page.
 
 **Developer package:** [Chrome Dev.30 · GitHub prerelease](https://github.com/efem360/YouTube-Master-Hub/releases/tag/v0.1.2-dev.30) (not a store release).
 
@@ -40,7 +40,7 @@ I develop browser tools and automation that make everyday digital workflows easi
 
 YouTube controls, layout customization and productivity features in one modular browser extension. I focus on cross-browser reliability, clear settings and regression testing.
 
-[Firefox 0.1.2 · Mozilla Add-ons](https://addons.mozilla.org/addon/youtube-master-hub/) · [Chrome Dev.30 · GitHub prerelease](https://github.com/efem360/YouTube-Master-Hub/releases/tag/v0.1.2-dev.30)
+[Firefox 0.1.2 · Mozilla Add-ons](https://addons.mozilla.org/addon/youtube-master-hub/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hbjpapdoflfmkmicdbgepaijghnkeoap) · [Chrome Dev.30 · GitHub prerelease](https://github.com/efem360/YouTube-Master-Hub/releases/tag/v0.1.2-dev.30)
 
 ### [Tampermonkey Scripts](https://github.com/efem360/Tampermonkey-Scripts)
 
