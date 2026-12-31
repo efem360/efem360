@@ -50,11 +50,13 @@ A separate collection of independent userscripts for everyday web workflows, int
 
 [Source collection](https://github.com/efem360/Tampermonkey-Scripts) · [Greasy Fork · Userscripts](https://greasyfork.org/tr/users/929592-efem360)
 
-**Featured published userscript:**
+### [efem360 Greasy Fork Scripts](https://greasyfork.org/tr/users/929592-efem360)
 
-<a href="https://greasyfork.org/tr/scripts/613713"><img src="./assets/button-instagram-bold.svg" width="350" alt="Instagram Bold Text Remover · Greasy Fork version 1.0.1"></a>
+<a href="https://greasyfork.org/tr/users/929592-efem360"><img src="./assets/project-greasyfork.svg" width="900" alt="efem360 Greasy Fork Scripts — published userscript collection"></a>
 
-Removes bold font weights from Instagram's interface for a lighter reading experience. [Explore all published userscripts](https://greasyfork.org/tr/users/929592-efem360).
+Explore my published Tampermonkey-compatible userscripts for interface customization, productivity and everyday browser workflows. The Greasy Fork author page shows the current collection, release details and installation information.
+
+[Browse all published userscripts on Greasy Fork](https://greasyfork.org/tr/users/929592-efem360)
 
 ### [Turkish Speech Synthesizer](https://github.com/efem360/Turkish-Speech-Synthesizer)
 
