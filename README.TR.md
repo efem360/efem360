@@ -50,9 +50,9 @@ YouTube oynatma, görünüm ve üretkenlik özelliklerini tek bir modüler eklen
 
 <a href="https://github.com/efem360/Google-Master-Hub"><img src="./assets/project-google-master-hub.svg" width="900" alt="Google Master Hub — modüler Google arama ve üretkenlik araçları, geliştirme önizlemesi"></a>
 
-Google Control Panel'in yerini alması için geliştirilen yerel tarayıcı eklentisi; modüler arama, araştırma ve üretkenlik araçları. İlk geliştirici [Gülşen Kalender](https://github.com/gulsenkalender); geliştirmeyi Kemal Kalender / efem360 sürdürmektedir. **v0.1.0 Dev.1 geliştirme önizlemesi** — açık kaynak; henüz tarayıcı mağazası yayını değil.
+Google Control Panel'in yerini alması için geliştirilen yerel tarayıcı eklentisi; modüler arama, araştırma ve üretkenlik araçları. **Proje sahibi ve yürütücüsü:** Kemal Kalender (efem360). **v0.1.0 Dev.1 geliştirme önizlemesi** — açık kaynak; henüz tarayıcı mağazası yayını değil.
 
-[Proje kaynak kodu](https://github.com/efem360/Google-Master-Hub) · [Katkıda bulunanlar ve atıf](https://github.com/efem360/Google-Master-Hub/blob/main/AUTHORS.md)
+[Proje kaynak kodu](https://github.com/efem360/Google-Master-Hub) · [Proje sahipliği ve kaynak bildirimleri](https://github.com/efem360/Google-Master-Hub/blob/main/AUTHORS.md)
 
 ### [Tampermonkey Scripts](https://github.com/efem360/Tampermonkey-Scripts)
 
