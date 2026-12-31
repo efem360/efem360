@@ -50,11 +50,13 @@ Günlük web iş akışları ve tarayıcı deneyimini kolaylaştıran bağımsı
 
 [Kaynak kod koleksiyonu](https://github.com/efem360/Tampermonkey-Scripts) · [Greasy Fork · Kullanıcı betiklerim](https://greasyfork.org/tr/users/929592-efem360)
 
-**Öne çıkan yayımlanmış betik:**
+### [efem360 Greasy Fork Scripts](https://greasyfork.org/tr/users/929592-efem360)
 
-<a href="https://greasyfork.org/tr/scripts/613713"><img src="./assets/button-instagram-bold.svg" width="350" alt="Instagram Kalın Yazı Kaldırma · Greasy Fork sürüm 1.0.1"></a>
+<a href="https://greasyfork.org/tr/users/929592-efem360"><img src="./assets/project-greasyfork.svg" width="900" alt="efem360 Greasy Fork Scripts — yayımlanmış kullanıcı betikleri koleksiyonu"></a>
 
-Instagram arayüzündeki kalın yazı ağırlıklarını kaldırarak daha sade bir okuma deneyimi sağlar. [Tüm yayımlanmış kullanıcı betiklerimi inceleyin.](https://greasyfork.org/tr/users/929592-efem360)
+Arayüz özelleştirme, üretkenlik ve günlük tarayıcı deneyimi için yayımladığım Tampermonkey uyumlu kullanıcı betiklerimi keşfedin. Güncel koleksiyona, sürüm ve kurulum bilgilerine Greasy Fork geliştirici profilimden ulaşabilirsiniz.
+
+[Greasy Fork'taki tüm yayımlanmış kullanıcı betiklerimi inceleyin](https://greasyfork.org/tr/users/929592-efem360)
 
 ### [Turkish Speech Synthesizer](https://github.com/efem360/Turkish-Speech-Synthesizer)
 
