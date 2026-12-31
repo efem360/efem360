@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="./assets/profile-hero.svg" width="1040" alt="Kemal Kalender (efem360) — software developer and open-source maintainer; browser tools, automation and speech applications">
+<a href="https://efem360.github.io/"><img src="./assets/profile-hero.svg" width="1040" alt="Kemal Kalender (efem360) — software developer and open-source maintainer; browser tools, automation and speech applications"></a>
 
 # Hi, I'm Kemal Kalender 👋
 
 **I build practical software, refine the details and share what works.**
+
+### [Visit my official website →](https://efem360.github.io/)
 
 [![English](./assets/lang-en.svg)](./README.md) [![Türkçe](./assets/lang-tr.svg)](./README.TR.md)
 
@@ -15,7 +17,7 @@
 <a href="https://g.dev/efem360"><img src="./assets/button-google.svg" width="164" alt="Google Developer profile"></a>
 <a href="https://tr.linkedin.com/in/kemalkalender"><img src="./assets/button-linkedin.svg" width="164" alt="LinkedIn profile"></a>
 
-**Official website:** [efem360.github.io](https://efem360.github.io/) · [Bio.link](https://bio.link/kemalkalender)
+[Bio.link](https://bio.link/kemalkalender)
 
 ### Stores & distribution
 
