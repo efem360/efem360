@@ -6,23 +6,29 @@
 
 **I build practical software, refine the details and share what works.**
 
-[English](#english) · [Türkçe](#turkce)
+[![English](./assets/lang-en.svg)](./README.md) [![Türkçe](./assets/lang-tr.svg)](./README.TR.md)
 
-<a href="https://g.dev/efem360"><img src="./assets/button-google.svg" width="176" alt="Google Developer Profile"></a>
-<a href="https://tr.linkedin.com/in/kemalkalender"><img src="./assets/button-linkedin.svg" width="176" alt="LinkedIn profile"></a>
-<a href="https://bio.link/kemalkalender"><img src="./assets/button-portfolio.svg" width="176" alt="Portfolio"></a>
+### Developer profiles
 
-<a href="https://greasyfork.org/tr/users/929592-efem360"><img src="./assets/button-greasyfork.svg" width="176" alt="Greasy Fork — Userscripts author profile"></a>
-<a href="https://addons.mozilla.org/addon/youtube-master-hub/"><img src="./assets/button-mozilla.svg" width="176" alt="Mozilla Add-ons — YouTube Master Hub"></a>
-<a href="https://github.com/efem360"><img src="./assets/button-github.svg" width="176" alt="GitHub profile"></a>
+<a href="https://github.com/efem360"><img src="./assets/button-github.svg" width="164" alt="GitHub developer profile"></a>
+<a href="https://g.dev/efem360"><img src="./assets/button-google.svg" width="164" alt="Google Developer profile"></a>
+<a href="https://tr.linkedin.com/in/kemalkalender"><img src="./assets/button-linkedin.svg" width="164" alt="LinkedIn profile"></a>
+<a href="https://bio.link/kemalkalender"><img src="./assets/button-portfolio.svg" width="164" alt="Portfolio"></a>
+
+### Stores & distribution
+
+<a href="https://greasyfork.org/tr/users/929592-efem360"><img src="./assets/button-greasyfork.svg" width="164" alt="Greasy Fork — published userscripts"></a>
+<a href="https://addons.mozilla.org/addon/youtube-master-hub/"><img src="./assets/button-mozilla.svg" width="164" alt="Mozilla Firefox Add-ons — YouTube Master Hub available"></a>
+<a href="https://github.com/efem360/YouTube-Master-Hub#edge-review"><img src="./assets/button-edge.en.svg" width="164" alt="Microsoft Edge — review status, not an install link"></a>
+<a href="https://github.com/efem360/YouTube-Master-Hub#opera-review"><img src="./assets/button-opera.en.svg" width="164" alt="Opera — review status, not an install link"></a>
+
+Firefox and Greasy Fork releases are available; Edge and Opera links lead to review status only.
+
+**Developer package:** [Chrome Dev.30 · GitHub prerelease](https://github.com/efem360/YouTube-Master-Hub/releases/tag/v0.1.2-dev.30) (not a store release).
 
 </div>
 
 <a id="english"></a>
-
-## Latest updates
-
-**30 December 2026 · Greasy Fork launch**: Published the first userscript, [Instagram Bold Text Remover v1.0.1](https://greasyfork.org/tr/scripts/613713), and added six public developer and project links to my [Greasy Fork author profile](https://greasyfork.org/tr/users/929592-efem360). You can now find the source and related work from one place.
 
 ## What I build
 
@@ -44,11 +50,11 @@ A separate collection of independent userscripts for everyday web workflows, int
 
 [Source collection](https://github.com/efem360/Tampermonkey-Scripts) · [Greasy Fork · Userscripts](https://greasyfork.org/tr/users/929592-efem360)
 
-**Published userscript:**
+**Featured published userscript:**
 
 <a href="https://greasyfork.org/tr/scripts/613713"><img src="./assets/button-instagram-bold.svg" width="350" alt="Instagram Bold Text Remover · Greasy Fork version 1.0.1"></a>
 
-Removes bold font weights from Instagram's interface for a lighter reading experience.
+Removes bold font weights from Instagram's interface for a lighter reading experience. [Explore all published userscripts](https://greasyfork.org/tr/users/929592-efem360).
 
 ### [Turkish Speech Synthesizer](https://github.com/efem360/Turkish-Speech-Synthesizer)
 
@@ -64,30 +70,9 @@ A Windows-focused Python/Flask interface for Turkish text-to-speech, supporting 
 
 I welcome reproducible bug reports, practical suggestions and useful contributions. Good software gets better through real feedback.
 
+
 ---
 
 <a id="turkce"></a>
 
-## Türkçe
-
-Merhaba, ben **Kemal Kalender**. Günlük dijital işleri kolaylaştıran tarayıcı araçları, otomasyon ve ses uygulamaları geliştiriyorum. Kullanışlı arayüzlere, çalışan sistemi koruyarak iyileştirmeye ve gerçek sorunlara çözüm üretmeye önem veriyorum.
-
-### Son gelişmeler
-
-**30 Aralık 2026 · Greasy Fork yayını**: İlk kullanıcı betiğimi, [Instagram Kalın Yazı Kaldırma v1.0.1](https://greasyfork.org/tr/scripts/613713), yayımladım ve [Greasy Fork geliştirici profilime](https://greasyfork.org/tr/users/929592-efem360) altı herkese açık geliştirici ve proje bağlantısı ekledim. Kaynak koda ve ilgili çalışmalarıma artık tek noktadan ulaşabilirsiniz.
-
-- **[YouTube Master Hub](https://github.com/efem360/YouTube-Master-Hub):** Firefox ve Chrome için modüler YouTube özelleştirme eklentisi. [Firefox 0.1.2](https://addons.mozilla.org/addon/youtube-master-hub/) · [Chrome Dev.30 ön sürümü](https://github.com/efem360/YouTube-Master-Hub/releases/tag/v0.1.2-dev.30)
-- **[Tampermonkey Scripts](https://github.com/efem360/Tampermonkey-Scripts):** Tarayıcı deneyimini kolaylaştıran bağımsız kullanıcı betikleri. [Greasy Fork geliştirici profilim](https://greasyfork.org/tr/users/929592-efem360) · [Yayımlanan betik: Instagram Kalın Yazı Kaldırma 1.0.1](https://greasyfork.org/tr/scripts/613713)
-- **[Turkish Speech Synthesizer](https://github.com/efem360/Turkish-Speech-Synthesizer):** Windows için Python/Flask tabanlı, yerel ve çevrimiçi çok motorlu Türkçe metin seslendirme projesi.
-
-**Çalışma alanlarım:** JavaScript · TypeScript · Python · HTML/CSS · Flask · tarayıcı eklentileri · otomatik ve manuel testler
-
-**Geliştirici topluluğu:** [Google Developer profilim](https://g.dev/efem360) · Gemini Agent Ready rozeti
-
-Hata bildirimleri, tekrar üretilebilir örnekler ve somut katkılar her zaman değerli.
-
-<div align="center">
-
-[GitHub](https://github.com/efem360) · [Portföy / Portfolio](https://bio.link/kemalkalender) · [Google Developer](https://g.dev/efem360) · [LinkedIn](https://tr.linkedin.com/in/kemalkalender) · [Greasy Fork](https://greasyfork.org/tr/users/929592-efem360)
-
-</div>
+**Türkçe:** [Profilimin Türkçe sürümünü okuyun.](./README.TR.md)
