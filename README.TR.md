@@ -30,10 +30,6 @@ Firefox ve Greasy Fork yayınları kullanılabilir; Edge ve Opera bağlantılar�
 
 <a id="turkce"></a>
 
-## Son gelişmeler
-
-**30 Aralık 2026 · Greasy Fork yayını:** İlk kullanıcı betiğimi, [Instagram Kalın Yazı Kaldırma v1.0.1](https://greasyfork.org/tr/scripts/613713), yayımladım ve [Greasy Fork geliştirici profilime](https://greasyfork.org/tr/users/929592-efem360) altı herkese açık geliştirici ve proje bağlantısı ekledim. [Güncel yayımlanmış kullanıcı betiklerime](https://greasyfork.org/tr/users/929592-efem360) ve kaynak koda artık tek noktadan ulaşabilirsiniz.
-
 ## Neler geliştiriyorum?
 
 Günlük dijital işleri kolaylaştıran tarayıcı araçları, otomasyon ve ses uygulamaları geliştiriyorum. Kullanışlı arayüzlere, çalışan sistemi koruyarak iyileştirmeye ve gerçek sorunlara çözüm üretmeye önem veriyorum.
