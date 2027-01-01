@@ -50,9 +50,9 @@ YouTube oynatma, görünüm ve üretkenlik özelliklerini tek bir modüler eklen
 
 <a href="https://github.com/efem360/Google-Master-Hub"><img src="./assets/project-google-master-hub.svg" width="900" alt="Google Master Hub — modüler Google arama ve üretkenlik araçları"></a>
 
-Google Control Panel'in yerini alması için geliştirilen yerel tarayıcı eklentisi; modüler arama, araştırma ve üretkenlik araçları. **Proje sahibi ve yürütücüsü:** Kemal Kalender (efem360). Açık kaynak kod ve geliştirici paketleri GitHub'dadır; güncel mağaza durumunu proje sayfasından izleyebilirsiniz.
+Google Control Panel'in yerini alması için geliştirilen yerel tarayıcı eklentisi; modüler arama, araştırma ve üretkenlik araçları. **Proje sahibi ve yürütücüsü:** Kemal Kalender (efem360). Açık kaynak kod ve geliştirici paketleri GitHub'dadır; Microsoft Edge mağazasında yayımdadır.
 
-[Proje kaynak kodu](https://github.com/efem360/Google-Master-Hub) · [Geliştirici paketleri · GitHub Releases](https://github.com/efem360/Google-Master-Hub/releases) · [Proje sahipliği ve kaynak bildirimleri](https://github.com/efem360/Google-Master-Hub/blob/main/AUTHORS.md)
+[Proje kaynak kodu](https://github.com/efem360/Google-Master-Hub) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/google-master-hub/ddppenlcdmkjojmkmgdhlnoohjgogmnh) · [Geliştirici paketleri · GitHub Releases](https://github.com/efem360/Google-Master-Hub/releases) · [Proje sahipliği ve kaynak bildirimleri](https://github.com/efem360/Google-Master-Hub/blob/main/AUTHORS.md)
 
 ### [Tampermonkey Scripts](https://github.com/efem360/Tampermonkey-Scripts)
 

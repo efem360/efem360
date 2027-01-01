@@ -50,9 +50,9 @@ YouTube controls, layout customization and productivity features in one modular 
 
 <a href="https://github.com/efem360/Google-Master-Hub"><img src="./assets/project-google-master-hub.svg" width="900" alt="Google Master Hub — modular Google search and productivity tools"></a>
 
-A native browser-extension successor to Google Control Panel, with modular search, research and productivity tools. **Project owner and maintainer:** Kemal Kalender (efem360). Public source and developer packages are available on GitHub; see the project page for current store availability.
+A native browser-extension successor to Google Control Panel, with modular search, research and productivity tools. **Project owner and maintainer:** Kemal Kalender (efem360). Public source and developer packages are available on GitHub; the extension is available on Microsoft Edge Add-ons.
 
-[Project source](https://github.com/efem360/Google-Master-Hub) · [Developer packages · GitHub Releases](https://github.com/efem360/Google-Master-Hub/releases) · [Project ownership and source notices](https://github.com/efem360/Google-Master-Hub/blob/main/AUTHORS.md)
+[Project source](https://github.com/efem360/Google-Master-Hub) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/google-master-hub/ddppenlcdmkjojmkmgdhlnoohjgogmnh) · [Developer packages · GitHub Releases](https://github.com/efem360/Google-Master-Hub/releases) · [Project ownership and source notices](https://github.com/efem360/Google-Master-Hub/blob/main/AUTHORS.md)
 
 ### [Tampermonkey Scripts](https://github.com/efem360/Tampermonkey-Scripts)
 
