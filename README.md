@@ -19,19 +19,6 @@
 
 [Bio.link](https://bio.link/kemalkalender) · [Wellfound professional profile](https://wellfound.com/u/kemal-kalender)
 
-### Stores & distribution
-
-<a href="https://greasyfork.org/tr/users/929592-efem360"><img src="./assets/button-greasyfork.svg" width="164" alt="Greasy Fork — published userscripts"></a>
-<a href="https://addons.mozilla.org/addon/youtube-master-hub/"><img src="./assets/button-mozilla.svg" width="164" alt="Mozilla Firefox Add-ons — YouTube Master Hub available"></a>
-<a href="https://microsoftedge.microsoft.com/addons/detail/hbjpapdoflfmkmicdbgepaijghnkeoap"><img src="./assets/button-edge.en.svg" width="164" alt="Microsoft Edge Add-ons — YouTube Master Hub"></a>
-<a href="https://github.com/efem360/YouTube-Master-Hub#opera-review"><img src="./assets/button-opera.en.svg" width="164" alt="Opera add-on information — project page"></a>
-
-Firefox and Microsoft Edge links above open YouTube Master Hub's published listings; Greasy Fork opens my userscript collection. Opera opens project release information, not a public installation listing.
-
-**Google Master Hub:** [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/google-master-hub/ddppenlcdmkjojmkmgdhlnoohjgogmnh) · [Browser and installation status](https://github.com/efem360/Google-Master-Hub#installation)
-
-**Chrome developer packages:** [YouTube Master Hub](https://github.com/efem360/YouTube-Master-Hub/releases/tag/v0.1.2-dev.30) · [Google Master Hub](https://github.com/efem360/Google-Master-Hub/releases/tag/v0.1.0-dev.1) (GitHub prereleases, not Chrome Web Store listings).
-
 </div>
 
 <a id="english"></a>
