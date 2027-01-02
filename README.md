@@ -26,9 +26,11 @@
 <a href="https://microsoftedge.microsoft.com/addons/detail/hbjpapdoflfmkmicdbgepaijghnkeoap"><img src="./assets/button-edge.en.svg" width="164" alt="Microsoft Edge Add-ons — YouTube Master Hub"></a>
 <a href="https://github.com/efem360/YouTube-Master-Hub#opera-review"><img src="./assets/button-opera.en.svg" width="164" alt="Opera add-on information — project page"></a>
 
-Firefox, Microsoft Edge and Greasy Fork open published listings; Opera opens release information on the project page.
+Firefox and Microsoft Edge links above open YouTube Master Hub's published listings; Greasy Fork opens my userscript collection. Opera opens project release information, not a public installation listing.
 
-**Developer package:** [Chrome developer packages · GitHub Releases](https://github.com/efem360/YouTube-Master-Hub/releases) (not a Chrome Web Store link).
+**Google Master Hub:** [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/google-master-hub/ddppenlcdmkjojmkmgdhlnoohjgogmnh) · [Browser and installation status](https://github.com/efem360/Google-Master-Hub#installation)
+
+**Chrome developer packages:** [YouTube Master Hub](https://github.com/efem360/YouTube-Master-Hub/releases/tag/v0.1.2-dev.30) · [Google Master Hub](https://github.com/efem360/Google-Master-Hub/releases/tag/v0.1.0-dev.1) (GitHub prereleases, not Chrome Web Store listings).
 
 </div>
 
@@ -44,7 +46,14 @@ I develop browser tools and automation that make everyday digital workflows easi
 
 YouTube controls, layout customization and productivity features in one modular browser extension. I focus on cross-browser reliability, clear settings and regression testing.
 
-[Firefox · Mozilla Add-ons](https://addons.mozilla.org/addon/youtube-master-hub/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hbjpapdoflfmkmicdbgepaijghnkeoap) · [Chrome developer packages · GitHub Releases](https://github.com/efem360/YouTube-Master-Hub/releases)
+| Distribution channel | Verified release status |
+| --- | --- |
+| [Firefox · Mozilla Add-ons](https://addons.mozilla.org/addon/youtube-master-hub/) | **0.1.2** · Published |
+| [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hbjpapdoflfmkmicdbgepaijghnkeoap) | **0.1.2-dev.30** · Published |
+| [Opera · Project release information](https://github.com/efem360/YouTube-Master-Hub#opera-review) | **0.1.2** · Awaiting moderation; no public installation link |
+| [Chrome · GitHub developer package](https://github.com/efem360/YouTube-Master-Hub/releases/tag/v0.1.2-dev.30) | **0.1.2-dev.30** · Development prerelease; no verified Chrome Web Store listing |
+
+[All releases](https://github.com/efem360/YouTube-Master-Hub/releases) · [Development and testing](https://github.com/efem360/YouTube-Master-Hub/blob/main/docs/DEVELOPMENT.md)
 
 ### [Google Master Hub](https://github.com/efem360/Google-Master-Hub)
 
@@ -52,7 +61,14 @@ YouTube controls, layout customization and productivity features in one modular 
 
 A native browser-extension successor to Google Control Panel, with modular search, research and productivity tools. **Project owner and maintainer:** Kemal Kalender (efem360). Public source and developer packages are available on GitHub; the extension is available on Microsoft Edge Add-ons.
 
-[Project source](https://github.com/efem360/Google-Master-Hub) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/google-master-hub/ddppenlcdmkjojmkmgdhlnoohjgogmnh) · [Developer packages · GitHub Releases](https://github.com/efem360/Google-Master-Hub/releases) · [Project ownership and source notices](https://github.com/efem360/Google-Master-Hub/blob/main/AUTHORS.md)
+| Distribution channel | Verified release status |
+| --- | --- |
+| [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/google-master-hub/ddppenlcdmkjojmkmgdhlnoohjgogmnh) | **0.1.0** · Published; storefront supports 51 languages |
+| [Firefox · Project installation information](https://github.com/efem360/Google-Master-Hub#installation) | **0.1.0** · Awaiting review; not yet a public listing |
+| [Opera · Project installation information](https://github.com/efem360/Google-Master-Hub#installation) | **0.1.0** · Awaiting moderation; no public installation link |
+| [Chrome · GitHub developer package](https://github.com/efem360/Google-Master-Hub/releases/tag/v0.1.0-dev.1) | **0.1.0-dev.1** · Development prerelease; no verified Chrome Web Store listing |
+
+[All releases](https://github.com/efem360/Google-Master-Hub/releases) · [Project ownership and source notices](https://github.com/efem360/Google-Master-Hub/blob/main/AUTHORS.md)
 
 ### [Tampermonkey Scripts](https://github.com/efem360/Tampermonkey-Scripts)
 
@@ -75,6 +91,12 @@ Explore my published Tampermonkey-compatible userscripts for interface customiza
 <a href="https://github.com/efem360/Turkish-Speech-Synthesizer"><img src="./assets/project-speech.svg" width="900" alt="Turkish Speech Synthesizer — Python and Flask multi-engine text-to-speech"></a>
 
 A Windows-focused Python/Flask interface for Turkish text-to-speech, supporting local and online speech synthesis engines.
+
+[Documented v2.2 development baseline](https://github.com/efem360/Turkish-Speech-Synthesizer#-23-version-history) · [Installation and source documentation](https://github.com/efem360/Turkish-Speech-Synthesizer#installation)
+
+### Instagram Panel
+
+An interface and workflow-management project in development. Public source and release are not available at this stage.
 
 ## My development focus
 

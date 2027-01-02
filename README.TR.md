@@ -26,9 +26,11 @@
 <a href="https://microsoftedge.microsoft.com/addons/detail/hbjpapdoflfmkmicdbgepaijghnkeoap"><img src="./assets/button-edge.tr.svg" width="164" alt="Microsoft Edge Add-ons — YouTube Master Hub"></a>
 <a href="https://github.com/efem360/YouTube-Master-Hub/blob/main/README.TR.md#opera-review"><img src="./assets/button-opera.tr.svg" width="164" alt="Opera eklenti bilgileri — proje sayfası"></a>
 
-Firefox, Microsoft Edge ve Greasy Fork yayımlanmış mağaza sayfalarına; Opera ise proje sayfasındaki yayın bilgilerine yönlendirir.
+Yukarıdaki Firefox ve Microsoft Edge bağlantıları YouTube Master Hub'ın yayımlanmış mağaza sayfalarına, Greasy Fork ise kullanıcı betiklerime yönlendirir. Opera bağlantısı herkese açık kurulum sayfası değil, proje yayın bilgisidir.
 
-**Geliştirici paketi:** [Chrome geliştirici paketleri · GitHub Releases](https://github.com/efem360/YouTube-Master-Hub/releases) (Chrome Web Store bağlantısı değildir).
+**Google Master Hub:** [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/google-master-hub/ddppenlcdmkjojmkmgdhlnoohjgogmnh) · [Tarayıcı ve kurulum durumu](https://github.com/efem360/Google-Master-Hub/blob/main/README.TR.md#installation)
+
+**Chrome geliştirici paketleri:** [YouTube Master Hub](https://github.com/efem360/YouTube-Master-Hub/releases/tag/v0.1.2-dev.30) · [Google Master Hub](https://github.com/efem360/Google-Master-Hub/releases/tag/v0.1.0-dev.1) (GitHub ön sürümleri, Chrome Web Store yayınları değildir).
 
 </div>
 
@@ -44,7 +46,14 @@ Günlük dijital işleri kolaylaştıran tarayıcı araçları, otomasyon ve ses
 
 YouTube oynatma, görünüm ve üretkenlik özelliklerini tek bir modüler eklentide birleştiriyorum. Tarayıcılar arası güvenilirlik, anlaşılır ayarlar ve regresyon testleri önceliklerim.
 
-[Firefox · Mozilla Add-ons](https://addons.mozilla.org/addon/youtube-master-hub/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hbjpapdoflfmkmicdbgepaijghnkeoap) · [Chrome geliştirici paketleri · GitHub Releases](https://github.com/efem360/YouTube-Master-Hub/releases)
+| Yayın kanalı | Doğrulanmış sürüm durumu |
+| --- | --- |
+| [Firefox · Mozilla Add-ons](https://addons.mozilla.org/addon/youtube-master-hub/) | **0.1.2** · Yayında |
+| [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hbjpapdoflfmkmicdbgepaijghnkeoap) | **0.1.2-dev.30** · Yayında |
+| [Opera · Proje yayın bilgisi](https://github.com/efem360/YouTube-Master-Hub/blob/main/README.TR.md#opera-review) | **0.1.2** · Mağaza incelemesinde; herkese açık kurulum bağlantısı yok |
+| [Chrome · GitHub geliştirici paketi](https://github.com/efem360/YouTube-Master-Hub/releases/tag/v0.1.2-dev.30) | **0.1.2-dev.30** · Geliştirme ön sürümü; doğrulanmış Chrome Web Store yayını yok |
+
+[Tüm sürümler](https://github.com/efem360/YouTube-Master-Hub/releases) · [Geliştirme ve testler](https://github.com/efem360/YouTube-Master-Hub/blob/main/docs/DEVELOPMENT.md)
 
 ### [Google Master Hub](https://github.com/efem360/Google-Master-Hub)
 
@@ -52,7 +61,14 @@ YouTube oynatma, görünüm ve üretkenlik özelliklerini tek bir modüler eklen
 
 Google Control Panel'in yerini alması için geliştirilen yerel tarayıcı eklentisi; modüler arama, araştırma ve üretkenlik araçları. **Proje sahibi ve yürütücüsü:** Kemal Kalender (efem360). Açık kaynak kod ve geliştirici paketleri GitHub'dadır; Microsoft Edge mağazasında yayımdadır.
 
-[Proje kaynak kodu](https://github.com/efem360/Google-Master-Hub) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/google-master-hub/ddppenlcdmkjojmkmgdhlnoohjgogmnh) · [Geliştirici paketleri · GitHub Releases](https://github.com/efem360/Google-Master-Hub/releases) · [Proje sahipliği ve kaynak bildirimleri](https://github.com/efem360/Google-Master-Hub/blob/main/AUTHORS.md)
+| Yayın kanalı | Doğrulanmış sürüm durumu |
+| --- | --- |
+| [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/google-master-hub/ddppenlcdmkjojmkmgdhlnoohjgogmnh) | **0.1.0** · Yayında; mağaza 51 dil destekliyor |
+| [Firefox · Proje kurulum bilgisi](https://github.com/efem360/Google-Master-Hub/blob/main/README.TR.md#installation) | **0.1.0** · Mağaza incelemesinde; herkese açık yayın henüz yok |
+| [Opera · Proje kurulum bilgisi](https://github.com/efem360/Google-Master-Hub/blob/main/README.TR.md#installation) | **0.1.0** · Mağaza incelemesinde; herkese açık kurulum bağlantısı yok |
+| [Chrome · GitHub geliştirici paketi](https://github.com/efem360/Google-Master-Hub/releases/tag/v0.1.0-dev.1) | **0.1.0-dev.1** · Geliştirme ön sürümü; doğrulanmış Chrome Web Store yayını yok |
+
+[Tüm sürümler](https://github.com/efem360/Google-Master-Hub/releases) · [Proje sahipliği ve kaynak bildirimleri](https://github.com/efem360/Google-Master-Hub/blob/main/AUTHORS.md)
 
 ### [Tampermonkey Scripts](https://github.com/efem360/Tampermonkey-Scripts)
 
@@ -75,6 +91,12 @@ Arayüz özelleştirme, üretkenlik ve günlük tarayıcı deneyimi için yayım
 <a href="https://github.com/efem360/Turkish-Speech-Synthesizer"><img src="./assets/project-speech.svg" width="900" alt="Turkish Speech Synthesizer — Python ve Flask ile çok motorlu Türkçe metin seslendirme"></a>
 
 Windows için Python/Flask tabanlı, yerel ve çevrimiçi çok motorlu Türkçe metin seslendirme projesi.
+
+[Belgelenmiş v2.2 geliştirme temeli](https://github.com/efem360/Turkish-Speech-Synthesizer/blob/main/README.TR.md#surum-gecmisi) · [Kurulum ve kaynak belgeleri](https://github.com/efem360/Turkish-Speech-Synthesizer/blob/main/README.TR.md#installation)
+
+### Instagram Panel
+
+Geliştirme aşamasındaki arayüz ve iş akışı yönetimi projesi. Bu aşamada kaynak kodu veya herkese açık sürümü bulunmuyor.
 
 ## Çalışma alanlarım
 
