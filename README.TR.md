@@ -19,19 +19,6 @@
 
 [Bio.link](https://bio.link/kemalkalender) · [Wellfound profesyonel profilim](https://wellfound.com/u/kemal-kalender)
 
-### Mağazalar ve yayın kanalları
-
-<a href="https://greasyfork.org/tr/users/929592-efem360"><img src="./assets/button-greasyfork.svg" width="164" alt="Greasy Fork — yayımlanmış kullanıcı betiklerim"></a>
-<a href="https://addons.mozilla.org/addon/youtube-master-hub/"><img src="./assets/button-mozilla.svg" width="164" alt="Mozilla Firefox Add-ons — YouTube Master Hub yayında"></a>
-<a href="https://microsoftedge.microsoft.com/addons/detail/hbjpapdoflfmkmicdbgepaijghnkeoap"><img src="./assets/button-edge.tr.svg" width="164" alt="Microsoft Edge Add-ons — YouTube Master Hub"></a>
-<a href="https://github.com/efem360/YouTube-Master-Hub/blob/main/README.TR.md#opera-review"><img src="./assets/button-opera.tr.svg" width="164" alt="Opera eklenti bilgileri — proje sayfası"></a>
-
-Yukarıdaki Firefox ve Microsoft Edge bağlantıları YouTube Master Hub'ın yayımlanmış mağaza sayfalarına, Greasy Fork ise kullanıcı betiklerime yönlendirir. Opera bağlantısı herkese açık kurulum sayfası değil, proje yayın bilgisidir.
-
-**Google Master Hub:** [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/google-master-hub/ddppenlcdmkjojmkmgdhlnoohjgogmnh) · [Tarayıcı ve kurulum durumu](https://github.com/efem360/Google-Master-Hub/blob/main/README.TR.md#installation)
-
-**Chrome geliştirici paketleri:** [YouTube Master Hub](https://github.com/efem360/YouTube-Master-Hub/releases/tag/v0.1.2-dev.30) · [Google Master Hub](https://github.com/efem360/Google-Master-Hub/releases/tag/v0.1.0-dev.1) (GitHub ön sürümleri, Chrome Web Store yayınları değildir).
-
 </div>
 
 <a id="turkce"></a>
