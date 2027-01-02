@@ -96,7 +96,7 @@ Windows için Python/Flask tabanlı, yerel ve çevrimiçi çok motorlu Türkçe 
 
 ### Instagram Panel
 
-Geliştirme aşamasındaki arayüz ve iş akışı yönetimi projesi. Bu aşamada kaynak kodu veya herkese açık sürümü bulunmuyor.
+Geliştirme aşamasındaki arayüz ve iş akışı yönetimi projesi. Henüz herkese açık kaynak kodu veya yayımlanmış sürümü yok.
 
 ## Çalışma alanlarım
 
